@@ -1,2 +1,2 @@
-# Pediksi-Nasabah-Bank-U.S-yang-Beresiko-Pindah-Menggunakan-Regresi-Logistik
-Project ini menerapkan algoritma regresi logistik untuk memprediksi nasabah Bank U.S yang beresiko pindah
+# Pediksi Nasabah Bank U.S yang Beresiko Pindah Menggunakan Regresi Logistik
+Proyek ini menerapkan model regresi logistik untuk memprediksi nasabah bank di U.S yang berisiko melakukan churn atau berpindah layanan. Model menunjukkan tingkat akurasi sebesar 80%, yang mengindikasikan kemampuan klasifikasi yang cukup baik dalam membedakan nasabah churn dan tidak churn. Variabel yang berpengaruh signifikan terhadap churn meliputi CreditScore, Gender, Age, Balance, dan IsActiveMember berdasarkan uji p-value < 0.05. Persamaan regresi logistik yang dihasilkan menjadi dasar perhitungan probabilitas perpindahan nasabah, sehingga dapat digunakan sebagai alat prediksi dalam pengambilan keputusan bisnis.
